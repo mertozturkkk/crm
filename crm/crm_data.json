@@ -1,0 +1,131 @@
+{
+    "musteriler": {
+        "M001": {
+            "musteri_id": "M001",
+            "ad": "Ahmet",
+            "soyad": "Yılmaz",
+            "telefon": "05321234567",
+            "email": "ahmet@mail.com",
+            "sirket": "Yılmaz A.Ş.",
+            "kayit_tarihi": "2026-05-10 22:47:50"
+        },
+        "M002": {
+            "musteri_id": "M002",
+            "ad": "Ayşe",
+            "soyad": "Kaya",
+            "telefon": "05559876543",
+            "email": "ayse.kaya@mail.com",
+            "sirket": "Kaya Yazılım",
+            "kayit_tarihi": "2026-05-10 22:47:50"
+        },
+        "M003": {
+            "musteri_id": "M003",
+            "ad": "Mehmet",
+            "soyad": "Demir",
+            "telefon": "05441112233",
+            "email": "mehmet.d@mail.com",
+            "sirket": "Demir Lojistik",
+            "kayit_tarihi": "2026-05-10 22:47:50"
+        }
+    },
+    "urunler": {
+        "U001": {
+            "urun_id": "U001",
+            "ad": "Premium CRM Lisansı",
+            "kategori": "Yazılım",
+            "fiyat": 5000.0,
+            "stok": 98
+        },
+        "U002": {
+            "urun_id": "U002",
+            "ad": "Sunucu Kurulumu",
+            "kategori": "Hizmet",
+            "fiyat": 2500.0,
+            "stok": 49
+        },
+        "U003": {
+            "urun_id": "U003",
+            "ad": "Bulut Depolama (1 TB)",
+            "kategori": "Hizmet",
+            "fiyat": 1200.0,
+            "stok": 195
+        }
+    },
+    "satislar": {
+        "S001": {
+            "satis_id": "S001",
+            "musteri_id": "M001",
+            "urun_id": "U001",
+            "adet": 2,
+            "fiyat": 5000.0,
+            "toplam_fiyat": 10000.0,
+            "tarih": "2026-05-10 22:47:50"
+        },
+        "S002": {
+            "satis_id": "S002",
+            "musteri_id": "M001",
+            "urun_id": "U002",
+            "adet": 1,
+            "fiyat": 2500.0,
+            "toplam_fiyat": 2500.0,
+            "tarih": "2026-05-10 22:47:50"
+        },
+        "S003": {
+            "satis_id": "S003",
+            "musteri_id": "M002",
+            "urun_id": "U003",
+            "adet": 5,
+            "fiyat": 1200.0,
+            "toplam_fiyat": 6000.0,
+            "tarih": "2026-05-10 22:47:50"
+        }
+    },
+    "talepler": {
+        "T001": {
+            "talep_id": "T001",
+            "musteri_id": "M001",
+            "konu": "Kurulum Hatası",
+            "aciklama": "Sunucu kurulumu sırasında hata alıyoruz.",
+            "durum": "Açık",
+            "tarih": "2026-05-10 22:47:50"
+        },
+        "T002": {
+            "talep_id": "T002",
+            "musteri_id": "M002",
+            "konu": "Şifre Sıfırlama",
+            "aciklama": "Sisteme giriş yapamıyorum, şifremi unuttum.",
+            "durum": "Açık",
+            "tarih": "2026-05-10 22:47:50"
+        }
+    },
+    "aktiviteler": {
+        "A001": {
+            "aktivite_id": "A001",
+            "musteri_id": "M001",
+            "tur": "Toplantı",
+            "notlar": "Kurulum detayları konuşuldu.",
+            "tarih": "2026-05-10 22:47:50"
+        },
+        "A002": {
+            "aktivite_id": "A002",
+            "musteri_id": "M003",
+            "tur": "Arama",
+            "notlar": "Yeni ürünlerimiz tanıtıldı, dönüş yapacaklar.",
+            "tarih": "2026-05-10 22:47:50"
+        },
+        "A003": {
+            "aktivite_id": "A003",
+            "musteri_id": "M002",
+            "tur": "Email",
+            "notlar": "Şifre sıfırlama linki gönderildi.",
+            "tarih": "2026-05-10 22:47:50"
+        },
+        "A004": {
+            "aktivite_id": "A004",
+            "musteri_id": "M002",
+            "tur": "Diğer",
+            "notlar": "",
+            "tarih": "2026-05-10 22:48:40"
+        }
+    }
+}
